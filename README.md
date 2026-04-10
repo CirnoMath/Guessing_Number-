@@ -1,5 +1,6 @@
-# Guessing_Number-
+## Guessing_Number-
 It's my first time upload project on this platform. From the roadmap.sh!
+```Python
 import random
 def main():
     number = random.randint(0, 100)
@@ -38,7 +39,7 @@ def main():
         else:
             print("Too high!")
         chances -= 1
-        print(f"You have {chances} chances left.")
+        print(f"You have {chances} chances left.")'
 
     if chances == 0:
         print(f"You lost! The number was {number}.")
@@ -48,7 +49,6 @@ def main():
         main()
     else:
         print("Exiting...")
-
 main()
-
+```
 https://roadmap.sh/projects/number-guessing-game
